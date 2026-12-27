@@ -1,0 +1,10 @@
+{
+  "name": "六年級社會段考自主練習平台",
+  "short_name": "社會段考複習",
+  "description": "115上翰林國小六年級社會（第七冊・第3～5單元）iPad自主練習與進度查看平台",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#245A8A",
+  "lang": "zh-Hant-TW"
+}
